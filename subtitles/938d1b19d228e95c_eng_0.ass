@@ -1,0 +1,167 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.22,0:00:07.51,Default,,0,0,0,,I find space to be fascinating!
+Dialogue: 0,0:00:07.60,0:00:10.23,Default,,0,0,0,,But sometimes I do miss\Nmy cavern on Earth.
+Dialogue: 0,0:00:10.31,0:00:13.06,Default,,0,0,0,,Well yeah, it was your home\Nfor thousands of cycles.
+Dialogue: 0,0:00:13.14,0:00:16.68,Default,,0,0,0,,But don't worry, Cheetor.\NCybertron has awesome caverns!
+Dialogue: 0,0:00:16.76,0:00:19.51,Default,,0,0,0,,Does it? I've always dreamed\Nof seeing Cybertron!
+Dialogue: 0,0:00:19.60,0:00:21.06,Default,,0,0,0,,Oh, you're gonna love it!
+Dialogue: 0,0:00:21.14,0:00:23.06,Default,,0,0,0,,Wait 'till you see\Nthe Singing Lights
+Dialogue: 0,0:00:23.14,0:00:25.10,Default,,0,0,0,,at the Core of Binary City!\NAnd,
+Dialogue: 0,0:00:25.18,0:00:27.51,Default,,0,0,0,,you can race forever\Nat Lithium Flats!
+Dialogue: 0,0:00:27.60,0:00:29.06,Default,,0,0,0,,Wow!
+Dialogue: 0,0:00:29.14,0:00:31.31,Default,,0,0,0,,When Windblade first came\Nto Cybertron,
+Dialogue: 0,0:00:31.39,0:00:33.72,Default,,0,0,0,,her favorite place was\Nthe top of Mount Helix.
+Dialogue: 0,0:00:33.81,0:00:35.48,Default,,0,0,0,,Right, Windblade?
+Dialogue: 0,0:00:35.56,0:00:37.64,Default,,0,0,0,,-[bang]\N-[gasp]
+Dialogue: 0,0:00:37.72,0:00:39.76,Default,,0,0,0,,Windblade?
+Dialogue: 0,0:00:42.93,0:00:44.81,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:00:44.89,0:00:46.56,Default,,0,0,0,,Windblade, you okay?
+Dialogue: 0,0:00:46.64,0:00:49.14,Default,,0,0,0,,Why do you have the Allspark?
+Dialogue: 0,0:00:49.22,0:00:51.35,Default,,0,0,0,,-Grrrr!\N-[gasp]
+Dialogue: 0,0:00:51.43,0:00:53.31,Default,,0,0,0,,[impact grunts]
+Dialogue: 0,0:00:55.51,0:00:57.34,Default,,0,0,0,,Ugh..!
+Dialogue: 0,0:01:02.93,0:01:05.31,Default,,0,0,0,,Windblade!
+Dialogue: 0,0:01:07.39,0:01:09.31,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:01:25.06,0:01:27.60,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:29.26,0:01:31.51,Default,,0,0,0,,I had infinite power!
+Dialogue: 0,0:01:31.60,0:01:34.48,Default,,0,0,0,,My enemies on their knees!
+Dialogue: 0,0:01:34.56,0:01:37.73,Default,,0,0,0,,And now it's all gone.
+Dialogue: 0,0:01:37.81,0:01:40.69,Default,,0,0,0,,And how does that make you feel?
+Dialogue: 0,0:01:40.76,0:01:43.80,Default,,0,0,0,,How do you think\Nthat makes me feel?
+Dialogue: 0,0:01:43.89,0:01:46.72,Default,,0,0,0,,I was the most powerful being\Nin the galaxy!
+Dialogue: 0,0:01:46.81,0:01:48.39,Default,,0,0,0,,And then--
+Dialogue: 0,0:01:48.47,0:01:50.47,Default,,0,0,0,,I'm sorry, our time is up.
+Dialogue: 0,0:01:50.56,0:01:53.06,Default,,0,0,0,,Hold that thought\Nfor our next session!
+Dialogue: 0,0:01:53.14,0:01:55.85,Default,,0,0,0,,Why you insolent little--
+Dialogue: 0,0:01:55.93,0:01:58.97,Default,,0,0,0,,[Optimus Prime] This is most\Nunlike Windblade.
+Dialogue: 0,0:01:59.06,0:02:02.39,Default,,0,0,0,,It is imperative that we find\Nher and recover the Allspark.
+Dialogue: 0,0:02:02.47,0:02:04.47,Default,,0,0,0,,Well then,\Nyou're gonna love this!
+Dialogue: 0,0:02:04.56,0:02:06.27,Default,,0,0,0,,I've found her!
+Dialogue: 0,0:02:06.35,0:02:08.43,Default,,0,0,0,,Analysis of Windblade's\Nflight path indicates
+Dialogue: 0,0:02:08.51,0:02:10.72,Default,,0,0,0,,she's here on this planet.
+Dialogue: 0,0:02:10.81,0:02:13.81,Default,,0,0,0,,Hot Rod, Bumblebee, Cheetor!\NCome with me.
+Dialogue: 0,0:02:21.47,0:02:23.68,Default,,0,0,0,,What happened to this place?
+Dialogue: 0,0:02:25.93,0:02:28.47,Default,,0,0,0,,[Optimus Prime] It would appear\Nno one has lived in this place
+Dialogue: 0,0:02:28.56,0:02:31.69,Default,,0,0,0,,-for eons.\N-Why would Windblade come here?
+Dialogue: 0,0:02:33.14,0:02:36.27,Default,,0,0,0,,[unintelligible whispers]
+Dialogue: 0,0:02:36.35,0:02:39.14,Default,,0,0,0,,-The Allspark is down there!\N-Autobots, roll out!
+Dialogue: 0,0:02:45.35,0:02:47.60,Default,,0,0,0,,I've never seen\Nanything like this.
+Dialogue: 0,0:02:48.68,0:02:50.93,Default,,0,0,0,,Spread out and search the area.
+Dialogue: 0,0:02:52.76,0:02:54.76,Default,,0,0,0,,She's not over here.
+Dialogue: 0,0:02:57.14,0:02:59.35,Default,,0,0,0,,I see her!
+Dialogue: 0,0:03:02.72,0:03:04.47,Default,,0,0,0,,[frantic pants]
+Dialogue: 0,0:03:05.89,0:03:07.77,Default,,0,0,0,,[Windblade] Arrgh!
+Dialogue: 0,0:03:09.56,0:03:11.52,Default,,0,0,0,,[Optimus Prime] Windblade,
+Dialogue: 0,0:03:11.60,0:03:14.89,Default,,0,0,0,,we are here to take you back\Nto the Ark.
+Dialogue: 0,0:03:14.97,0:03:16.93,Default,,0,0,0,,You can dig faster\Nwith two hands--
+Dialogue: 0,0:03:17.01,0:03:18.55,Default,,0,0,0,,-Grrrr!\N-Uh-oh!
+Dialogue: 0,0:03:18.64,0:03:20.39,Default,,0,0,0,,-[effort grunt]\N-Oof!
+Dialogue: 0,0:03:20.47,0:03:22.64,Default,,0,0,0,,Windblade! Wait!
+Dialogue: 0,0:03:31.35,0:03:33.64,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:03:33.72,0:03:35.89,Default,,0,0,0,,What is she doing?
+Dialogue: 0,0:03:35.97,0:03:39.01,Default,,0,0,0,,-What's wrong with her?\N-We must help her.
+Dialogue: 0,0:03:39.10,0:03:41.23,Default,,0,0,0,,I sense there is\Nan ancient power here
+Dialogue: 0,0:03:41.31,0:03:43.02,Default,,0,0,0,,that has taken over Windblade.
+Dialogue: 0,0:03:43.10,0:03:45.18,Default,,0,0,0,,It wants the Allspark!
+Dialogue: 0,0:03:47.22,0:03:49.01,Default,,0,0,0,,[crack]
+Dialogue: 0,0:03:52.76,0:03:54.64,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:04:01.10,0:04:03.52,Default,,0,0,0,,We can't let her go in there!
+Dialogue: 0,0:04:08.39,0:04:10.60,Default,,0,0,0,,Windblade! Snap out of it!
+Dialogue: 0,0:04:10.68,0:04:12.43,Default,,0,0,0,,[effort grunts]
+Dialogue: 0,0:04:14.06,0:04:15.85,Default,,0,0,0,,[gasp!]
+Dialogue: 0,0:04:18.93,0:04:20.89,Default,,0,0,0,,Take cover!
+Dialogue: 0,0:04:20.97,0:04:23.26,Default,,0,0,0,,[blast, pew]
+Dialogue: 0,0:04:23.35,0:04:25.56,Default,,0,0,0,,-[effort groans]\N-Agh!
+Dialogue: 0,0:04:29.89,0:04:32.93,Default,,0,0,0,,Bumblebee, Hot Rod,\Nopen that door!
+Dialogue: 0,0:04:33.89,0:04:35.68,Default,,0,0,0,,[blast]
+Dialogue: 0,0:04:41.43,0:04:43.43,Default,,0,0,0,,[Teletraan-X] I've determined\Nyou have an emotional need
+Dialogue: 0,0:04:43.51,0:04:45.26,Default,,0,0,0,,for someone to trust you. Thus,
+Dialogue: 0,0:04:45.35,0:04:48.02,Default,,0,0,0,,I will trust you.
+Dialogue: 0,0:04:48.10,0:04:50.02,Default,,0,0,0,,What's this all about?
+Dialogue: 0,0:04:50.10,0:04:52.27,Default,,0,0,0,,-I am trusting you.\N-What?
+Dialogue: 0,0:04:52.35,0:04:55.39,Default,,0,0,0,,I have given you 15%\Nmore cell space.
+Dialogue: 0,0:04:55.47,0:04:58.89,Default,,0,0,0,,-Put it to good use!\N-That's completely-- Ah!
+Dialogue: 0,0:05:01.26,0:05:03.80,Default,,0,0,0,,Oh... why thank you!
+Dialogue: 0,0:05:03.89,0:05:06.31,Default,,0,0,0,,It's so much more!
+Dialogue: 0,0:05:06.39,0:05:09.64,Default,,0,0,0,,I do feel better about myself.
+Dialogue: 0,0:05:09.72,0:05:11.97,Default,,0,0,0,,Imagine how much better\NI would feel
+Dialogue: 0,0:05:12.06,0:05:13.89,Default,,0,0,0,,with another 4%!
+Dialogue: 0,0:05:13.97,0:05:17.01,Default,,0,0,0,,Hmmm. Trust is built\Nin increments.
+Dialogue: 0,0:05:18.26,0:05:20.30,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:05:20.39,0:05:22.31,Default,,0,0,0,,[evil laugh]
+Dialogue: 0,0:05:22.39,0:05:24.35,Default,,0,0,0,,Oh my!
+Dialogue: 0,0:05:30.43,0:05:32.47,Default,,0,0,0,,Who built this place?
+Dialogue: 0,0:05:32.56,0:05:34.56,Default,,0,0,0,,Glad they went with something\Nother than blue.
+Dialogue: 0,0:05:34.64,0:05:36.60,Default,,0,0,0,,Whoever "they" are.
+Dialogue: 0,0:05:38.14,0:05:40.47,Default,,0,0,0,,Windblade is just\Naround the corner.
+Dialogue: 0,0:05:40.56,0:05:42.98,Default,,0,0,0,,Approach her with caution.
+Dialogue: 0,0:05:54.60,0:05:56.48,Default,,0,0,0,,Wha--?
+Dialogue: 0,0:06:00.10,0:06:01.68,Default,,0,0,0,,[growl]
+Dialogue: 0,0:06:01.76,0:06:03.97,Default,,0,0,0,,[Bumblebee] Cheetor, wait!
+Dialogue: 0,0:06:04.60,0:06:06.39,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:06:14.72,0:06:17.10,Default,,0,0,0,,Bee! We've got our own problems!
+Dialogue: 0,0:06:20.01,0:06:21.76,Default,,0,0,0,,[pew pew pew]
+Dialogue: 0,0:06:23.10,0:06:24.89,Default,,0,0,0,,[blast]
+Dialogue: 0,0:06:25.72,0:06:27.64,Default,,0,0,0,,[weapons firing]
+Dialogue: 0,0:06:31.22,0:06:33.10,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:06:36.10,0:06:38.02,Default,,0,0,0,,[effort cry]
+Dialogue: 0,0:06:40.51,0:06:42.59,Default,,0,0,0,,[blast]
+Dialogue: 0,0:06:42.68,0:06:44.51,Default,,0,0,0,,[effort grunt]
+Dialogue: 0,0:06:50.89,0:06:52.60,Default,,0,0,0,,[heavy breaths]
+Dialogue: 0,0:06:52.68,0:06:54.64,Default,,0,0,0,,Rrrraagh!
+Dialogue: 0,0:06:54.72,0:06:56.55,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:06:59.01,0:07:00.97,Default,,0,0,0,,[clang]
+Dialogue: 0,0:07:01.06,0:07:03.69,Default,,0,0,0,,-Windblade, no!\N-It's not Windblade!
+Dialogue: 0,0:07:03.76,0:07:06.55,Default,,0,0,0,,Whatever you are,\Nspare our friend.
+Dialogue: 0,0:07:06.64,0:07:08.68,Default,,0,0,0,,And return the Allspark.
+Dialogue: 0,0:07:08.76,0:07:10.68,Default,,0,0,0,,It is everything to us.
+Dialogue: 0,0:07:10.76,0:07:13.18,Default,,0,0,0,,[Croaton/Windblade]\NStay... back..!
+Dialogue: 0,0:07:25.26,0:07:27.18,Default,,0,0,0,,Nooooo!
+Dialogue: 0,0:07:29.81,0:07:31.73,Default,,0,0,0,,[ethereal chanting]
+Dialogue: 0,0:07:37.93,0:07:39.85,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:44.64,0:07:46.81,Default,,0,0,0,,What have you done?
+Dialogue: 0,0:07:47.64,0:07:49.56,Default,,0,0,0,,[rumble]
+Dialogue: 0,0:07:57.43,0:07:59.68,Default,,0,0,0,,-A Titan!\N-Whoa...!
+Dialogue: 0,0:08:08.93,0:08:10.72,Default,,0,0,0,,This is Croaton.
+Dialogue: 0,0:08:10.81,0:08:13.10,Default,,0,0,0,,He will speak to you through me.
+Dialogue: 0,0:08:22.85,0:08:25.14,Default,,0,0,0,,Travelers of the Allspark.
+Dialogue: 0,0:08:25.22,0:08:28.72,Default,,0,0,0,,I have laid on this planet\Nfor millennia,
+Dialogue: 0,0:08:28.81,0:08:31.89,Default,,0,0,0,,my spark almost extinguished.
+Dialogue: 0,0:08:31.97,0:08:34.60,Default,,0,0,0,,I landed here to colonize\Nthis planet
+Dialogue: 0,0:08:34.68,0:08:36.76,Default,,0,0,0,,along with my citizens.
+Dialogue: 0,0:08:36.85,0:08:40.39,Default,,0,0,0,,But we were attacked by an\Nimmensely powerful force.
+Dialogue: 0,0:08:40.47,0:08:43.22,Default,,0,0,0,,My citizens were taken from me.
+Dialogue: 0,0:08:43.31,0:08:46.64,Default,,0,0,0,,I was left gravely damaged and\Nimmobilized.
+Dialogue: 0,0:08:46.72,0:08:50.39,Default,,0,0,0,,I sensed the Allspark passing\Nnear and called out,
+Dialogue: 0,0:08:50.47,0:08:52.89,Default,,0,0,0,,asking the City Speaker\Nfor help.
+Dialogue: 0,0:08:52.97,0:08:56.43,Default,,0,0,0,,Thanks to her the Allspark\Nhas restored me.
+Dialogue: 0,0:08:56.51,0:08:59.55,Default,,0,0,0,,And now I must go\Nand find my citizens.
+Dialogue: 0,0:09:01.22,0:09:03.64,Default,,0,0,0,,[crumble]
+Dialogue: 0,0:09:03.72,0:09:05.80,Default,,0,0,0,,[ethereal chanting]
+Dialogue: 0,0:09:19.76,0:09:22.72,Default,,0,0,0,,Fear not, my new friends.
+Dialogue: 0,0:09:33.81,0:09:35.52,Default,,0,0,0,,-Wow!\N-[gasp]
+Dialogue: 0,0:09:35.60,0:09:37.39,Default,,0,0,0,,Wow!
+Dialogue: 0,0:09:39.31,0:09:42.31,Default,,0,0,0,,City Speaker, I thank you.
+Dialogue: 0,0:09:44.35,0:09:47.60,Default,,0,0,0,,You're welcome. Good luck,\NCroaton.
+Dialogue: 0,0:09:47.68,0:09:49.89,Default,,0,0,0,,It's time for us to go.
+Dialogue: 0,0:10:10.22,0:10:13.22,Default,,0,0,0,,[Teletraan-X] I see you! You\Nmust return to your cell!
+Dialogue: 0,0:10:13.31,0:10:15.48,Default,,0,0,0,,[Teletraan-X] This is about\Ntrust!
+Dialogue: 0,0:10:15.56,0:10:18.23,Default,,0,0,0,,Trust is for fools!
+Dialogue: 0,0:10:18.31,0:10:20.39,Default,,0,0,0,,-[clink]\N-Oof! [gasp]
+Dialogue: 0,0:10:20.47,0:10:22.72,Default,,0,0,0,,-Waaaaahhhh!\N-[impact grunts]
+Dialogue: 0,0:10:22.81,0:10:24.52,Default,,0,0,0,,Aaaggghhh!
+Dialogue: 0,0:10:24.60,0:10:26.52,Default,,0,0,0,,Gaaahhhhh!
+Dialogue: 0,0:10:30.85,0:10:34.85,Default,,0,0,0,,[rock music plays]
+Dialogue: 0,0:10:38.56,0:10:41.06,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
